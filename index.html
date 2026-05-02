@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>龍　表情</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>龍の表情</h1>
+        
+        <!-- 龍の画像（頭は1つであることを確認済みの画像を使用） -->
+        <div class="image-frame">
+            <img id="main-dragon" src="images/normal.jpeg" alt="Dragon">
+        </div>
+
+        <!-- 視覚的なボタンエリア -->
+        <div class="button-grid">
+            <button class="btn btn-joy" onclick="updateFace('joy')">喜</button>
+            <button class="btn btn-anger" onclick="updateFace('anger')">怒</button>
+            <button class="btn btn-sorrow" onclick="updateFace('sorrow')">哀</button>
+            <button class="btn btn-pleasure" onclick="updateFace('pleasure')">楽</button>
+            <button class="btn btn-surprise" onclick="updateFace('surprise')">驚</button>
+            <button class="btn btn-sleepy" onclick="updateFace('sleepy')">眠</button>
+            <button class="btn btn-bashful" onclick="updateFace('bashful')">照</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
